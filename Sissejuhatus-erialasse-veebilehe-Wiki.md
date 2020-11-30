@@ -1,2 +1,1 @@
-Welcome to the SE-netileht wiki!
 Tegime oma kursusele(2020 aasta Tartu Ülikooli Informaatika kursuslastele) kodulehe. Veebilehe on valmistanud: Aleksander Tamm, Brandon Rauba ja Rudolf Raidma. Meie eesmärgiks oli luua kasutusvõimalustega veebileht, mis oleks meie kursust tutvustav ning ka kasulik meile: lingid, tunniplaan, uudised ja pildid kursusekaaslastest, et ikka näod oleksid tuttavad.
